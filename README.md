@@ -1,4 +1,8 @@
-### Hi there 👋   <img align="right" height="200" src="https://i.gifer.com/En1y.gif" />
+<img align="right" height="200" src="https://i.gifer.com/En1y.gif" />
+
+<div align="center">
+  <h3><b>Hi 😘</b></h3>
+</div>
 
 <br><br>
 
